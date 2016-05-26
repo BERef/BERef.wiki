@@ -1,21 +1,23 @@
-# Start window
+# Development Plan
+
+## Start window
 For creating new library or open an existed library.
 
-## UI
+### UI
 - [ ] Layout
 - [ ] List of existed library
 - [ ] Create New Library button
 - [ ] Open Library from Disk button 
 
-# Main window
+## Main window
 For normally operations.
 
-## UI
+### UI
 - [ ] Layout
 - [ ] Menu bar
 - [ ] Bib Entries' Data Grid
 
-## Features
+### Features
 - [ ] Exit
 - [ ] About BERef
 - [ ] New Library
