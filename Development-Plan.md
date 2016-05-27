@@ -5,7 +5,7 @@ For creating new library or open an existed library.
 
 ### UI
 - [ ] Layout
-- [ ] List of existed library
+- [ ] List of existed libraries
 - [ ] Create New Library button
 - [ ] Open Library from Disk button 
 
